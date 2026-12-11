@@ -70,6 +70,7 @@ ul li a{
 .myself h2{
     margin: 20px 20px 20px 20px;
     font-size: 2.4rem;
+    display: flex;
 }
 .myself p{
     margin: 20px 20px 20px 20px;
@@ -85,4 +86,32 @@ ul li a{
     margin-right: 100px;
     border-radius: 50%;
     border: 2px solid white;
+}
+
+
+/* Colour tokens — override to re-skin the effect:
+   --ink    main text colour (defaults to currentColor)
+   --ink-2  primary accent   --ink-3  secondary accent */
+:root { --ink: cyan; --ink-2: #FF4FD8; --ink-3: grey; }
+
+/* 10 Cipher — scrambled characters decode into the word, then re-encrypt */
+.fx-decoder {
+  font: 600 2.4 "JetBrains Mono", monospace;
+  display:flex;
+  letter-spacing: .08em;
+  color: var(--ink-3);
+}
+.fx-decoder::after {
+  content: "▓K#R1&Q";
+  animation: fx-decoder 4s steps(1) infinite;
+}
+@keyframes fx-decoder {
+  0%   { content: "▓K#R1&Q"; color: var(--ink-3); }
+  8%   { content: "S%#ODN▒"; }
+  12%  { content: "AE*EN"; }
+  18%  { content: "AC0M£N"; }
+  25%  { content: "AM@N"; }
+  30%, 82% { content: "AMAN"; color: var(--ink); }
+  86%  { content: "A3C0*€N"; color: var(--ink-3); }
+  90%  { content: "▒#COD1Q"; }
 }
