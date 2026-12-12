@@ -7,16 +7,18 @@
 }
 .navbar{
     height: 80px;
-    width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    border: 2px solid white;
+    border-radius: 40px 10px 40px 10px;
+    margin: 0px 40px 0px 40px;
 }
 
 ul{
     display: flex;
     list-style: none;
-    margin: 0 10px 0 700px;
+    margin: 0 10px 0 600px;
     gap: 3rem;
     height: 100%;
     align-items: center;
@@ -26,7 +28,7 @@ ul li a{
     background: blue;
     color: white;
     pointer-events:fill;
-    border-radius: 7px;
+    border-radius: 15px 0px 15px 0px;
     padding: 15px 20px 15px 20px;
 }
 
@@ -41,7 +43,7 @@ ul li a{
     color: #fff;
     border: none;
     padding: 15px 20px 15px 20px;
-    border-radius: 8px;
+    border-radius: 15px 0px 15px 0px;
     cursor: pointer;
     font-size: 1rem;
     margin-right: 70px;
